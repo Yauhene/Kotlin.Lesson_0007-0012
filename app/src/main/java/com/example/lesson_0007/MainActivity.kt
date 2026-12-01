@@ -34,9 +34,7 @@ class MainActivity : ComponentActivity(), NavigationView.OnNavigationItemSelecte
 
 
         var rcView = findViewById<RecyclerView>(R.id.rcView)
-        Log.d("TEST", "---- I'm here FIRST----------------------------")
         rcView.hasFixedSize()
-        Log.d("TEST", "---- I'm here ----------------------------")
         rcView.layoutManager = LinearLayoutManager(this)
         rcView.adapter = MyAdapter(list, this)
 
