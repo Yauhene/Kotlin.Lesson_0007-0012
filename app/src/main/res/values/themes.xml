@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Lesson_0007"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>

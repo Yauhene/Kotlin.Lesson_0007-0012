@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <group
+        android:checkableBehavior="single"
+        android:visible="true">
+        <item
+            android:id="@+id/id_fish"
+            android:icon="@drawable/ic_fish"
+            android:title="@string/fish"
+            android:visible="true" />
+        <item
+            android:id="@+id/id_na"
+            android:icon="@drawable/ic_na"
+            android:title="@string/na"
+            android:visible="true" />
+        <item
+            android:id="@+id/id_sna"
+            android:icon="@drawable/ic_sna"
+            android:title="@string/sna"
+            android:visible="true" />
+        <item
+            android:id="@+id/id_history"
+            android:icon="@drawable/ic_history"
+            android:title="@string/history"
+            android:visible="true" />
+
+    </group>
+
+</menu>
