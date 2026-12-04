@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Ресурсы для категории Рыба-->
+<resources>
+    <string-array name="fish">
+        <item>Сом</item>
+        <item>Налим</item>
+        <item>Щука</item>
+        <item>Карп</item>
+    </string-array>
+    <string-array name="fish_content">
+        <item>Сом, та еще тварь</item>
+        <item>Налим - подхалим</item>
+        <item>Щука - редкая сука</item>
+        <item>Карп, сука, личность!</item>
+    </string-array>
+    <array name="fish_image_array">
+        <item>@drawable/som</item>
+        <item>@drawable/nalim</item>
+        <item>@drawable/stchuka</item>
+        <item>@drawable/carp</item>
+    </array>
+    <string-array name="na">
+        <item>Черви</item>
+        <item>Мухи</item>
+        <item>Насекомые</item>
+        <item>Опарыш</item>
+    </string-array>
+    <string-array name="na_content">
+        <item>Червь — одна из самых универсальных живых наживок, на которую берут карась,
+            лещ, плотва, окунь, карп, линь, налим и даже хищники вроде щуки или сома. Главные козыри
+            червя — естественное движение в воде и запах</item>
+        <item>В рыбалке муха — это и живая наживка для поплавочной ловли, и популярная искусственная
+            приманка («мушка», «стример» или силиконовая имитация) для нахлыста, спиннинга и
+            мормышинга.</item>
+        <item>Насекомые и их личинки — одна из самых естественных и уловистых живых наживок для
+            рыбалки, особенно весной и летом.</item>
+        <item>Опарыш — это популярная живая наживка (личинка мясной мухи) для ловли мирной рыбы,
+            особенно плотвы, леща, густеры, карася и карпа.</item>
+    </string-array>
+    <array name="na_image_array">
+        <item>@drawable/chervi</item>
+        <item>@drawable/muhi</item>
+        <item>@drawable/nasekomye</item>
+        <item>@drawable/oparysh</item>
+    </array>
+</resources>

@@ -63,5 +63,12 @@ override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ViewHolder {
         var listItem = listArrayR.get(position)
         holder.bind(listItem, contextR)
     }
-
+    /**
+     * Функция обновления адаптера
+     */
+    fun updateAdapter(listArray: List<ListItem>) {
+        listArrayR.clear() // очистка старого массива
+        listArrayR.addAll(listArray) // заполнение массива новыми данными
+        notifyDataSetChanged() // сообщение об изменении данных
+    }
 }
